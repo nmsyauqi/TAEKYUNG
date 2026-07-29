@@ -1,4 +1,4 @@
-# TAEKYUNG
+# TAEKYUNG web prototype
 
 ## Project Overview
 TAEKYUNG is a Laravel-based website rebuild project that preserves the existing visual design while modernizing the site architecture, navigation, and content management.
