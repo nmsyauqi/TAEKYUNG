@@ -1,7 +1,7 @@
-# TAEKYUNG web prototype
+# TAEKYUNG web ppprototype
 
 ## Project Overview
-TAEKYUNG is a Laravel-based website rebuild project that preserves the existing visual design while modernizing the site architecture, navigation, and content management.
+TAEKYUNG web prototype is a Laravel-based website rebuild project that preserves the existing visual design while modernizing the site architecture, navigation, and content management.
 
 ## Goals
 - Menyederhanakan navigasi website agar lebih mudah dipakai, khususnya untuk pengguna mobile.
